@@ -1,7 +1,5 @@
 ``` sheel
 src/
-  actions/
-    actionType.js
   components/
     ...
   containers/
@@ -9,12 +7,12 @@ src/
     member/
     lists/
     write/
-  constants/
-    constants.js
   modules/
     ...
   styles/
     ...
-  utils/
+  lib/
     ...
+    constants.js
+```
 ```
