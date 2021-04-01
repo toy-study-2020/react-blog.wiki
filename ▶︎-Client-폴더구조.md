@@ -1,5 +1,3 @@
-## Client 폴더 구조
-
 ``` sheel
 src/
   actions/
