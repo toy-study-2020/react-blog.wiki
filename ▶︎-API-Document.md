@@ -68,3 +68,14 @@ response data
 }
 ```
 
+
+
+#### /api/auth/check
+
+method : GET / type : JSON
+
+
+
+#### /api/auth/logout
+
+method : POST / type : JSON
