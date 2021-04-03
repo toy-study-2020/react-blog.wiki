@@ -90,6 +90,8 @@ method : POST / type : JSON
 
 #### /api/posts/
 
+**[게시글 작성]**
+
 method : POST / type : JSON
 
 request data :
@@ -105,11 +107,121 @@ response data :
 
 ```json
 {
-    "_id": "6068533c675ae005804382fe",
-    "title": "post title test",
-    "body": "post body test",
-    "publishedDate": "2021-04-03T11:36:28.461Z",
+    "_id": "60686261e6a34c096cf089fc",
+    "title": "post title test3",
+    "body": "post body test3",
+    "user": {
+        "_id": "6067e31ed17fd30e428c2b6a"
+    },
+    "publishedDate": "2021-04-03T12:41:05.188Z",
     "__v": 0
 }
+```
+
+
+
+**[게시글 조회]**
+
+method : GET / type : JSON
+
+response data : (array)
+
+```json
+[
+    {
+        "user": {
+            "_id": "6067e31ed17fd30e428c2b6a"
+        },
+        "_id": "60686261e6a34c096cf089fc",
+        "title": "post title test3",
+        "body": "post body test3",
+        "publishedDate": "2021-04-03T12:41:05.188Z",
+        "__v": 0
+    },
+    {
+        "user": {
+            "_id": "6067e31ed17fd30e428c2b6a"
+        },
+        "_id": "6068621ca681f809607bd701",
+        "title": "post title test2",
+        "body": "post body test2",
+        "publishedDate": "2021-04-03T12:39:56.572Z",
+        "__v": 0
+    }
+]
+```
+
+
+
+##### /api/posts/:id
+
+**[특정 게시글 조회]**
+
+methode : GET / type : JSON 
+
+param : posts id
+
+response data :
+
+```json
+// api url : /api/posts/6068621ca681f809607bd701
+
+{
+    "user": {
+        "_id": "6067e31ed17fd30e428c2b6a"
+    },
+    "_id": "6068621ca681f809607bd701",
+    "title": "post title test2",
+    "body": "post body test2",
+    "publishedDate": "2021-04-03T12:39:56.572Z",
+    "__v": 0
+}
+```
+
+**[특정 게시글 수정]**
+
+methode : PATCH / type : JSON 
+
+param : posts id
+
+request data : 
+
+```json
+{
+    "title" : "POST title PATCH",
+    "body" : "POST body PATCH"
+}
+```
+
+response data :
+
+```json
+// api url : /api/posts/6068621ca681f809607bd701
+
+{
+    "user": {
+        "_id": "6067e31ed17fd30e428c2b6a"
+    },
+    "_id": "6068621ca681f809607bd701",
+    "title": "POST title PATCH",
+    "body": "POST body PATCH",
+    "publishedDate": "2021-04-03T12:39:56.572Z",
+    "__v": 0
+}
+```
+
+
+
+**[특정 게시글 삭제]**
+
+methode : DELETE / type : JSON 
+
+param : posts id
+
+response data : 
+
+```json
+// api url : /api/posts/6068621ca681f809607bd701
+
 ```
 
