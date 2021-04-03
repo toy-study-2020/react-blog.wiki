@@ -83,10 +83,11 @@ method : POST / type : JSON
 
 ### post API 
 
-* [POST] 글쓰기 : 전달 데이터 {title, body, user(cookie)}
+* [POST] 글쓰기 : 전달 데이터 {title, body, user(cookie)} [로그인한 상태일때]
 * [GET] 조회 
-* [PATCH] 수정 : 전달 파라미터 {id}
-* [DELETE] 삭제 : 전달 파라미터 {id}
+* [GET] 특정 게시글 조회 
+* [PATCH] 수정 : 전달 파라미터 {id} [로그인한 상태일때,본인글 일때]
+* [DELETE] 삭제 : 전달 파라미터 {id} [로그인한 상태일때,본인글 일때]
 
 #### /api/posts/
 
