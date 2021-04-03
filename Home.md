@@ -14,4 +14,4 @@
   - http://3.35.238.124/api/auth/check
   - http://3.35.238.124/api/posts/
   - http://3.35.238.124/api/posts/:id
-- (API document)[https://github.com/toy-study-2020/react-blog/wiki/%E2%96%B6%EF%B8%8E-API-Document]
+- [API document](https://github.com/toy-study-2020/react-blog/wiki/%E2%96%B6%EF%B8%8E-API-Document)
