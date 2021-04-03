@@ -10,4 +10,32 @@
 ### auth API 
 
 * [POST] 로그인 : 전달 데이터 {Id, Password} 
-* [POST] 회원가입 : 전달 데이터 {Id, Password, PasswordConform, Name, Email, Gender}
+* [POST] 회원가입 : 전달 데이터 {userId, password, name, email}
+* [POST] 로그아웃 : 전달 데이터 없음
+* [GET] 로그인상태 체크 
+
+#### /api/auth/login
+
+method : POST
+
+request data : JSON
+
+```json
+{
+    "userId" : "user Id",
+    "password" : "user Password"
+}
+```
+
+response data : JSON
+
+```json
+{
+    "_id": "6067e31ed17fd30e428c2b6a",
+    "userId": "admin",
+    "name": "어드민",
+    "email": "admin@admin.com",
+    "__v": 0
+}
+```
+
