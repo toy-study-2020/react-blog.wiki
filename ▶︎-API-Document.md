@@ -1,5 +1,15 @@
 # Backend API Document
 
+API URL : http://3.35.238.124
+- http://3.35.238.124/api/auth/login
+- http://3.35.238.124/api/auth/register
+- http://3.35.238.124/api/auth/logout
+- http://3.35.238.124/api/auth/check
+- http://3.35.238.124/api/posts/
+- http://3.35.238.124/api/posts/:id
+
+
+
 ### API ROUTER
 
 * auth : 회원관련 API (회원가입,로그인)
