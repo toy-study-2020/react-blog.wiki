@@ -79,3 +79,37 @@ method : GET / type : JSON
 #### /api/auth/logout
 
 method : POST / type : JSON
+
+
+### post API 
+
+* [POST] 글쓰기 : 전달 데이터 {title, body, user(cookie)}
+* [GET] 조회 
+* [PATCH] 수정 : 전달 파라미터 {id}
+* [DELETE] 삭제 : 전달 파라미터 {id}
+
+#### /api/posts/
+
+method : POST / type : JSON
+
+request data :
+
+```json
+{
+    "title":"post title test",
+    "body" :"post body test"
+}
+```
+
+response data :
+
+```json
+{
+    "_id": "6068533c675ae005804382fe",
+    "title": "post title test",
+    "body": "post body test",
+    "publishedDate": "2021-04-03T11:36:28.461Z",
+    "__v": 0
+}
+```
+
