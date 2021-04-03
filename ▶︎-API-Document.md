@@ -16,18 +16,47 @@
 
 #### /api/auth/login
 
-method : POST
+method : POST / type : JSON
 
-request data : JSON
+request data : 
 
 ```json
 {
-    "userId" : "user Id",
-    "password" : "user Password"
+    "userId" : "user Id {String}",
+    "password" : "user Password {String}"
 }
 ```
 
-response data : JSON
+response data : 
+
+```json
+{
+    "_id": "6067e31ed17fd30e428c2b6a",
+    "userId": "admin",
+    "name": "어드민",
+    "email": "admin@admin.com",
+    "__v": 0
+}
+```
+
+
+
+#### /api/auth/register
+
+method : POST / type : JSON
+
+reqeust data :
+
+```json
+{
+    "userId"  : "userId {String}",
+    "password": "password {String}",
+    "name"    : "name {String}",
+    "email"   : "email {String}"
+}
+```
+
+response data
 
 ```json
 {
