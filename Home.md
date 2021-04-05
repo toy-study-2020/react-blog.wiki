@@ -3,6 +3,7 @@
 ## Ground Rule
 
 - 그라운드 룰 정하기 (데일리 스크럼 / 마일스톤)
+REACT_APP_API_URL=http://3.35.238.124
 
 ## Server API 
 
