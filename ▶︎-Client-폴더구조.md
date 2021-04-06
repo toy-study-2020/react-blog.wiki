@@ -1,5 +1,7 @@
 ``` sheel
 src/
+  config/
+    ...
   components/
     ...
   containers/
